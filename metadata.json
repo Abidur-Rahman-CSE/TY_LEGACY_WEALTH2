@@ -1,0 +1,11 @@
+{
+  "name": "Gemini Multimodal Workspace",
+  "description": "A high-fidelity full-stack creative studio and chat playground leveraging Gemini's multimodal capabilities, search grounding, image generation, text-to-speech, and video orchestration.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
